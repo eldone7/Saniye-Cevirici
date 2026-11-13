@@ -1,0 +1,8 @@
+toplam_sn = int(input("Toplam saniyeyi giriniz: "))
+
+saat = toplam_sn // 3600
+kalan_saniye = toplam_sn % 3600
+dakika = kalan_saniye // 60
+saniye = kalan_saniye % 60
+
+print("Girilen saniye:",toplam_sn,"saniye =",saat,"saat",dakika,"dakika",saniye,"saniye")
